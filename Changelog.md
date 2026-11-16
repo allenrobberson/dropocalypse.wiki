@@ -1,1 +1,80 @@
-404: Not Found
+# Changelog
+
+All versions are on the [Releases page](https://github.com/allenrobberson/dropocalypse/releases). Each release has Mac and Windows downloads plus the PDF guide.
+
+## 1.2.1
+- ⬇ A dedicated **Updates** menu, always in the toolbar and in the detached controls window (moved out of the Look panel). It turns pink when a new version is out.
+- 🔴 The **Record** button is grey until you record, and red only while recording.
+- 🎞 Smoother: the Mac version presents frames the fast way again (recording now draws its own copy of the picture), and recordings use an exact 60/30 fps timeline.
+
+## 1.2.0
+- 🔴 Record the visuals and the music to an MP4 video (H.264 + AAC) with the **Record** / **Stop** button or **R**. The toolbar is never in the video.
+- Choose 720p60, 1080p60 or 4K30, and where recordings are saved (Movies / Videos by default, or any folder).
+- In the toolbar and the detached controls window, on Mac and Windows. "Saved …" messages appear in the controls window when it's detached, so the audience doesn't see them.
+
+## 1.1.0
+- 🖥️🖥️ Detachable controls: **Detach** (or **D**) moves the toolbar into its own window with every control stacked top to bottom, so it can stay on the main screen while the visuals play full screen on another display. **Attach** or closing the window puts it back; the choice is remembered (Mac and Windows).
+- 📺 Screen picker: send the visuals full screen to any connected display in one click.
+- Mac: the menu bar and Dock stay usable when the visuals are full screen on a second display. Windows: full screen stays exact when moving between displays with different scaling.
+
+## 1.0.1
+- 🎨 New app icon (Mac and Windows).
+- 🔏 Mac download signed with Developer ID and notarized by Apple: no more "unidentified developer" warning.
+- 🍎 Mac App Store edition (sandboxed, updates through the App Store) built and uploaded automatically.
+
+## 1.0.0
+- 🚀 **One-click updates:** **Update now** downloads the new version, verifies it against the release's SHA-256 checksums, installs it over the old one and reopens (Mac and Windows). Releases now include `SHA256SUMS.txt`.
+
+## 0.9.2
+- ⚡ **Faster reactions:** the logo's squash, bounce, slide and wobble now hit on the frame the beat is detected; Mac audio buffers halved to ~2.7 ms; Windows *System audio* delivered in ~3 ms chunks instead of 10 ms (low-latency helper stream).
+
+## 0.9.1
+- 🧪 Rebuild to test update notifications.
+
+## 0.9.0
+- 🔔 **Update notifications:** a daily check for new versions, with an **Update available** button in the toolbar (**Download** or **Ignore for 24 hours**) (Look panel: on/off and **Check now**; Mac: **Check for Updates…** menu item).
+
+## 0.8.0
+- 🧊 New **Tesseract** style (24): a glowing neon 4D hypercube rotating through the fourth dimension, spinning harder on every beat.
+
+## 0.7.0
+- ☑️ **Style list with checkboxes**: choose which styles auto-cycle rotates through (All / None, saved between launches).
+- 🌇 **Outrun Grid**: the horizon spectrum meter now runs the full width of the screen in sunset colors, with a reflection on the floor.
+
+## 0.6.0
+- 🌈 Three new styles: **Mirror Equalizer**, **LED Meter** and **Rainbow Peaks** (23 in total).
+- 🌅 **Outrun Grid**: the sun is smooth instead of stair-stepped.
+
+## 0.5.1
+- 📖 "What's new" sections in the README and PDF guide.
+
+## 0.5.0
+- 🎧 **Mac: listen to Spotify or any app** directly, or all Mac audio, with no mic (macOS 14.2+, Core Audio process taps). The Audio panel's source picker became a drop-down of open apps.
+
+## 0.4.4
+- 📖 Documentation updates for full screen, Pulsar Ridges and Discussions.
+
+## 0.4.3
+- 🖥 **Mac full screen covers every pixel**, including beside the MacBook notch, with the menu bar and Dock hidden. Esc exits full screen.
+
+## 0.4.2
+- 〰️ **Pulsar Ridges** stretch edge to edge.
+- ❤️ GitHub Sponsors button and support section.
+
+## 0.4.1
+- 📄 A printable, full-color **PDF user guide** in every download.
+
+## 0.4.0
+- ✨ **10 classic-favorite styles**: Bass Ring, Neon Equalizer, Pulsar Ridges, Outrun Grid, Hyperspace, Particle Storm, Lightning Storm, Digital Rain, Lava Lamp and Inferno (20 in total).
+
+## 0.3.0
+- 🪟 **Portable Windows version**: no install and no admin rights, with system-audio capture.
+
+## 0.2.0
+- 🔥 Renamed to **Dropocalypse**, with a full user guide in the README.
+
+## 0.1.1
+- 🎯 Tunnel, Starburst, Kaleido Bloom, Liquid Plasma and Vortex now burst from the exact center (no hollow circle).
+
+## 0.1.0
+- 🎉 First release for Mac: 10 Winamp/MilkDrop-style styles, a bass-reactive logo (pulse, squash, bounce, slide, wobble), an auto-hiding top toolbar and low-latency audio.
