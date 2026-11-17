@@ -7,7 +7,7 @@ Yes. No account, no ads, no tracking, no watermark, no paid tier. It's MIT licen
 No. Audio is analyzed live on your computer and thrown away. The only thing Dropocalypse ever connects to is GitHub: once a day to see whether a newer version is out, and to download an update when you click **Update now**. That request sends nothing about you or your audio, and you can turn it off in the **Updates** menu (**Check for updates automatically**).
 
 **How do I know when there's an update?**
-From 0.9.0 on, a pink **Update** button appears in the toolbar when a new version is out. From 1.0, click it and choose **Update now**: Dropocalypse downloads, verifies, installs and reopens the new version by itself. You can also pick **Download page**, or **Ignore for 24 hours** to hide it until tomorrow. You can also click **Watch → Custom → Releases** on the GitHub page to get an email for each release.
+Open the **Updates** menu in the toolbar (it is also in the detached controls window; it is not in the Look panel). It turns pink and reads **Update X.Y.Z** when a new version is out. **Update now** downloads it, checks the published SHA-256 checksum, and installs it only if that check passes. On Mac it also requires a Developer ID signature from the same team as the copy you're running, accepted by Gatekeeper. On Windows, once the copy you're running is code-signed, the new one must be signed by the same publisher. If a check fails, the menu shows the reason and the app you have stays as it is. You can also pick **Download page**, or **Ignore for 24 hours**. The Microsoft Store edition is updated by the Store instead. You can also click **Watch → Custom → Releases** on the GitHub page to get an email for each release.
 
 **Can I use it on stream (OBS, Twitch, YouTube)?**
 Yes. Capture the Dropocalypse window in OBS (Window Capture on Windows, macOS Screen Capture on a Mac). Hide the toolbar with **Esc** first.
@@ -28,7 +28,7 @@ No. The Windows version is portable: unzip and run, nothing is installed.
 Not built in, but Chrome's *Cast screen* works, and AirPlay, Miracast and HDMI work better. See [[Live Shows and TVs]].
 
 **Will it run MilkDrop presets?**
-Not yet. All 24 styles are original code. Loading `.milk` presets through projectM is on the roadmap.
+Not yet. All 25 styles are original code. Loading `.milk` presets through projectM is on the roadmap.
 
 **Which computers does it need?**
 Mac: macOS 13 Ventura or later, Apple Silicon or Intel (app audio needs 14.2+). Windows: 10 or 11, 64-bit, with a DirectX 11 GPU (practically every PC from the last decade).
