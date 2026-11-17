@@ -1,6 +1,28 @@
 # Changelog
 
-All versions are on the [Releases page](https://github.com/allenrobberson/dropocalypse/releases). Each release has Mac and Windows downloads plus the PDF guide.
+All versions are on the [Releases page](https://github.com/allenrobberson/dropocalypse/releases). Each release has Mac, Windows and Linux downloads plus the PDF guide.
+
+## 1.2.12
+- 🐧 **Dropocalypse for Linux.** A new AppImage download (one file, nothing to install) for Ubuntu, Debian, Fedora, Mint, Arch and other 64-bit distributions, plus a plain .tar.gz. Same 25 styles, logo motion, two-screen mode, recording and one-click updates as Mac and Windows. By default it listens to **what the computer is playing**; works with X11 or Wayland and PulseAudio or PipeWire. Recording needs ffmpeg.
+
+## 1.2.11
+- ⚡ **Lower CPU, same picture.** The simple waveform styles (tunnel, lines, bars, dots, Lissajous) are drawn on the GPU. The app sleeps while its window is minimized or covered, and it skips the toolbar work while the toolbar is hidden. **Look → Frame rate** stays on **Display** (the monitor's refresh). Choose **60** or **30** to use less CPU. While the toolbar is showing, the status line includes a frame time such as **6.2 ms**.
+
+## 1.2.10
+- 🪟 **Windows: Update now leaves one copy running.** The old Dropocalypse closes before the new version starts, so you no longer end up with two windows. Opening the app again while it is already running brings that window forward.
+
+## 1.2.9
+- 🪟 **Windows: other apps keep playing.** System audio is shared-mode loopback only. Dropocalypse no longer opens a silent playback stream or changes the output's period, so Windows Media Player and other apps can play while it is open. The status line shows a buffer of about 10 ms.
+
+## 1.2.8
+- 🔮 **Full Kaleidoscope** (style 25), on Mac and Windows: a mandala that fills the frame. Strong 4-way mirroring that sometimes tightens into an 8-way radial pattern, in saturated neon cyan, magenta, electric blue, gold and acid green. Bass zooms, pulses and turns it; mids and highs change the color and detail. It is in the style list and in auto-cycle, and the logo still sits on top.
+- 📱 **Frame** in the Look panel (toolbar and the detached controls): **Landscape** fills the window, as before. **Portrait** centers a 9:16 frame, including in full screen on a landscape display, and recordings match it: 720×1280, 1080×1920 or 2160×3840. The choice is saved. It can't be changed while a recording is in progress.
+
+## 1.2.7
+- 🔏 **Update now** still checks the release's SHA-256 checksum, and it now checks the download's code signature before replacing the app. On Mac the new app must be validly signed with the same Developer ID team as the copy you're running, and macOS Gatekeeper must accept it. On Windows that signature check turns on once the copy you're running is itself code-signed; unsigned builds keep updating after the checksum matches.
+- If a check fails, Dropocalypse shows the reason in the **Updates** menu and leaves the current version in place. Use **Download page** in that same menu, or try again later.
+- Automatic checks, **Check now** and **Update now** are in the **Updates** menu in the toolbar and in the detached controls window (not in the Look panel).
+- 🪟 A **Microsoft Store** edition. The Store installs its updates, so that copy has no GitHub updater and no **Update now**. The portable zip on the Releases page is the edition that updates from GitHub.
 
 ## 1.2.6
 - 📸 The printable User Guide now has screenshots of the toolbar, the Motion, Audio and recording panels, the style list and the detached controls window.
