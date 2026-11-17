@@ -6,8 +6,10 @@ Get both versions from the **[latest release](https://github.com/allenrobberson/
 |---|---|
 | `Dropocalypse-…-macOS.dmg` | Mac (drag-to-Applications installer) |
 | `Dropocalypse-…-macOS.zip` | Mac (the app in a zip, same thing) |
-| `Dropocalypse-…-Windows-portable.zip` | Windows 10/11, 64-bit, no install |
+| `Dropocalypse-…-Windows-portable.zip` | Windows 10/11, 64-bit, no install, updates from GitHub |
 | `Dropocalypse-User-Guide.pdf` | A printable, full-color guide for both |
+
+A **Microsoft Store** edition is also published through the Store. That copy is updated by the Store, so it has no **Update now** and does not check GitHub. Your logo and settings still live in `%APPDATA%\Dropocalypse`. Until it shows up in the Store, use the portable zip.
 
 ## 🍎 Mac
 
@@ -27,13 +29,25 @@ Requires macOS 13 Ventura or later on an Apple Silicon or Intel Mac.
 
 Requires Windows 10 or 11 (64-bit). Settings and your logo are saved in `%APPDATA%\Dropocalypse`. To remove the app, delete that folder and the app folder.
 
+## 🐧 Linux (AppImage: one file, nothing to install)
+
+1. Download the `Linux-x86_64.AppImage`.
+2. Make it executable: right-click it → **Properties** → **Allow executing file as program**, or run `chmod +x Dropocalypse-*.AppImage`.
+3. Double-click it (or run `./Dropocalypse-*.AppImage`).
+4. By default it listens to **what the computer is playing**, so you don't need a microphone. Pick a specific output, a mic or a line-in under **Audio**.
+
+Works on 64-bit Ubuntu 22.04 or later, Debian 12, Fedora, Linux Mint, Arch and other current distributions, with X11 or Wayland and PulseAudio or PipeWire. Recording needs **ffmpeg** (`sudo apt install ffmpeg`), and choosing files uses zenity or kdialog. Prefer a plain folder? Use the `Linux-x86_64.tar.gz`. Settings and your logo are saved in `~/.config/dropocalypse`.
+
+If the AppImage won't start on Ubuntu 22.04 or older with a message about FUSE, install `libfuse2` or run it with `--appimage-extract-and-run`.
+
 ## Updating
 
-From version **1.0**, Dropocalypse updates itself: when a new version is out, a pink **Update** button appears in the toolbar. Click it, then **Update now**. It downloads the new version, checks it against the release's published SHA-256 checksums, installs it and reopens, with your logo and settings kept. (0.9.x shows the button but only opens the download page; update to 1.0 by hand once.)
+From version **1.0**, Dropocalypse updates itself: when a new version is out, a pink **Update** button appears in the toolbar. Click it, then **Update now**. It downloads the new version, checks the SHA-256 checksum published with the release, and installs it only if that check passes. On Mac it also requires a valid Developer ID signature from the same team as the copy you're running, accepted by Gatekeeper. On Windows, once the copy you're running is code-signed, the new one must be signed by the same publisher; until then the checksum is enough. Your logo and settings are kept. (0.9.x shows the button but only opens the download page; update to 1.0 by hand once.)
 
 - **Mac:** Dropocalypse must be in a folder it can edit, such as **Applications**. If you run it straight from the disk image, it will ask you to move it first.
+- **Linux:** the AppImage replaces itself, so keep it in a folder you can edit, such as your home folder. The `.tar.gz` copy updates by downloading the new one.
 - **Windows:** keep the Dropocalypse folder somewhere you can edit (Documents, Desktop, a USB stick). The old version is swapped out in place; no admin rights are needed.
-- If anything fails (no internet, a bad download, a locked folder), nothing is changed. Use **Download page** instead. For an email on every release, click **Watch → Custom → Releases** on the GitHub page.
+- If anything fails, nothing is changed and the **Updates** menu says why. That includes no internet, a bad download, a locked folder, a Mac download that isn't signed by the same Developer ID or that Gatekeeper rejects, and (once your Windows copy is code-signed) a download signed by a different publisher. Use **Download page** in that menu, or try again later. For an email on every release, click **Watch → Custom → Releases** on the GitHub page. The Microsoft Store edition does not use this updater.
 
 Download the new version and replace the old one: drag the new app into **Applications** on a Mac (choose **Replace**), or swap in the new folder on Windows. Your logo, style and settings are kept.
 
@@ -41,9 +55,10 @@ Download the new version and replace the old one: drag the new app into **Applic
 
 - **Mac:** drag **Dropocalypse** from Applications to the Trash. To also remove your saved logo and settings, delete `~/Library/Application Support/Dropocalypse`.
 - **Windows:** delete the app folder and `%APPDATA%\Dropocalypse`. Nothing else was installed.
+- **Linux:** delete the AppImage (or the folder) and `~/.config/dropocalypse`.
 
 ## Why the security warnings?
 
-Dropocalypse is free and made by one developer. Apple charges $99 a year to notarize Mac apps, and Windows code-signing certificates cost money too, so for now the downloads aren't signed. The warnings mean "this app isn't from an identified developer", not that anything harmful was found. The full source code is public, and every download is built by GitHub Actions from that code. Signing the Mac app is the first [sponsorship](Support-the-Project) goal.
+The Mac app has been signed and notarized since 1.0.1, so it opens without a security warning. The portable Windows download is not code-signed yet (signing through SignPath is in progress), so Windows may still say "Windows protected your PC" the first time: click **More info → Run anyway**. That means the file has no publisher signature, not that anything harmful was found. The full source code is public, and every download is built by GitHub Actions from that code. Sponsorships help keep the Mac signing membership and Windows signing going: see [Support the Project](Support-the-Project).
 
 Next: [[Quick Start]]
